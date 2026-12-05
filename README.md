@@ -1,10 +1,8 @@
-# JavaScript & Web Development Journey
+## 📅 Progress Log
 
-Daily JavaScript fundamentals, DOM manipulation, and full-stack web development projects as part of my 9-month SWE journey.
-
-## Progress Log
-
-| Day | Date | Topics Covered | Practice Files |
+| Day | Topic Covered | Key Concepts & Files | Status |
 | :--- | :--- | :--- | :--- |
-| **Day 1** | Dec 2, 2026 | JavaScript setup, basic syntax & `console.table()` | `lec1.js`, `lec1prac.js` |
-| **Day 2** | Dec 3, 2026 | Variables (`let`, `const`, `var`) & JavaScript data types (Chai aur Code Lecture 2) | `lec2.js`, `lec2prac.js` |
+| **Day 1** | JS Setup & Variables | `const`, `let`, `var`, `console.table()` (`lec1.js`, `lec1prac.js`) | ✅ Completed |
+| **Day 2** | Data Types & ECMA Standards | `"use strict"`, Primitives (`String`, `Number`, `BigInt`, `Boolean`, `null`, `undefined`, `Symbol`), `typeof` quirks (`lec2.js`) | ✅ Completed |
+| **Day 3** | Type Conversion & Precedence | `Number()`, `Boolean()`, `NaN`, `"1" + 2 + 2` vs `1 + 2 + "2"` (`lec3.js`) | ✅ Completed |
+| **Day 4** | Operations & Comparisons | Arithmetic (`**`, `%`), prefix/postfix `++`, loose (`==`) vs strict (`===`) equality, `null` comparison quirks (`lec4.js`) | ✅ Completed |
