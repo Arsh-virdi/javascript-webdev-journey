@@ -8,3 +8,4 @@
 | **Day 4** | Operations & Comparisons | Arithmetic (`**`, `%`), prefix/postfix `++`, loose (`==`) vs strict (`===`) equality, `null` comparison quirks (`lec4.js`) | ✅ Completed |
 | **Day 5** | Datatype Comparisons & Coercion Edge Cases | Strict (`===`) vs loose (`==`) equality, relational comparisons across mixed types, `null` & `undefined` quirks (`lec5.js`) | ✅ Completed |
 | **Day 6** | Data Types of JavaScript Summary | Primitive vs Non-Primitive (Reference) types, `Symbol`, `BigInt`, dynamic typing & `typeof` interview quirks (`lec5.js`) | ✅ Completed |
+| **Day 7** | Stack & Heap Memory | Primitive (pass-by-value in Stack) vs Non-Primitive (pass-by-reference in Heap) memory allocation (`lec6.js`) | ✅ Completed |
