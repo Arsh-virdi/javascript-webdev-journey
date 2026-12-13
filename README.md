@@ -10,3 +10,4 @@
 | **Day 6** | Data Types of JavaScript Summary | Primitive vs Non-Primitive (Reference) types, `Symbol`, `BigInt`, dynamic typing & `typeof` interview quirks (`lec5.js`) | ✅ Completed |
 | **Day 7** | Stack & Heap Memory | Primitive (pass-by-value in Stack) vs Non-Primitive (pass-by-reference in Heap) memory allocation (`lec6.js`) | ✅ Completed |
 | **Day 8** | Core Fundamentals Revision (Lectures 1–9) | Revised setup, `let`/`const`/`var`, primitive & non-primitive data types, type conversion, operator coercion, comparisons (`===` vs `==`) & Stack/Heap memory | ✅ Completed |
+| **Day 9** | Strings & String Methods (Lecture 11) | String interpolation (`` `${}` ``), `new String()` prototype methods, `charAt()`, `indexOf()`, `substring()`, `slice()`, `trim()`, `replace()`, `includes()` & `split()` (`lec7.js`) | ✅ Completed |
