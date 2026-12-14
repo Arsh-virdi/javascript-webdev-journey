@@ -11,3 +11,4 @@
 | **Day 7** | Stack & Heap Memory | Primitive (pass-by-value in Stack) vs Non-Primitive (pass-by-reference in Heap) memory allocation (`lec6.js`) | ✅ Completed |
 | **Day 8** | Core Fundamentals Revision (Lectures 1–9) | Revised setup, `let`/`const`/`var`, primitive & non-primitive data types, type conversion, operator coercion, comparisons (`===` vs `==`) & Stack/Heap memory | ✅ Completed |
 | **Day 9** | Strings & String Methods (Lecture 11) | String interpolation (`` `${}` ``), `new String()` prototype methods, `charAt()`, `indexOf()`, `substring()`, `slice()`, `trim()`, `replace()`, `includes()` & `split()` (`lec7.js`) | ✅ Completed |
+| **Day 10** | Numbers & Maths in JavaScript | `new Number()` methods (`toString()`, `toFixed()`, `toPrecision()`, `toLocaleString('en-IN')`), `Math` object (`abs`, `round`, `ceil`, `floor`, `min`, `max`), and `Math.random()` range formula (`lec8.js`) | ✅ Completed |
