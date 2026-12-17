@@ -13,4 +13,5 @@
 | **Day 9** | Strings & String Methods (Lecture 11) | String interpolation (`` `${}` ``), `new String()` prototype methods, `charAt()`, `indexOf()`, `substring()`, `slice()`, `trim()`, `replace()`, `includes()` & `split()` (`lec7.js`) | ✅ Completed |
 | **Day 10** | Numbers & Maths in JavaScript | `new Number()` methods (`toString()`, `toFixed()`, `toPrecision()`, `toLocaleString('en-IN')`), `Math` object (`abs`, `round`, `ceil`, `floor`, `min`, `max`), and `Math.random()` range formula (`lec8.js`) | ✅ Completed |
 | **Day 11** | Date and Time in Depth in JavaScript | `new Date()` instantiation, UNIX epoch milliseconds (`Date.now()`), zero-indexed months (`0–11`), getter methods (`getFullYear`, `getMonth`, `getDay`), and `toLocaleString()` formatting (`lec9.js`) | ✅ Completed |
+| **Day 12** | Arrays in JavaScript (Part 1) | Array creation, indexing, `push`/`pop`/`unshift`/`shift`, `includes`/`indexOf`/`join`, and `slice()` vs. `splice()` mutation behavior (`lec10.js`) | ✅ Completed |
 
