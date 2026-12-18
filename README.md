@@ -14,4 +14,5 @@
 | **Day 10** | Numbers & Maths in JavaScript | `new Number()` methods (`toString()`, `toFixed()`, `toPrecision()`, `toLocaleString('en-IN')`), `Math` object (`abs`, `round`, `ceil`, `floor`, `min`, `max`), and `Math.random()` range formula (`lec8.js`) | ✅ Completed |
 | **Day 11** | Date and Time in Depth in JavaScript | `new Date()` instantiation, UNIX epoch milliseconds (`Date.now()`), zero-indexed months (`0–11`), getter methods (`getFullYear`, `getMonth`, `getDay`), and `toLocaleString()` formatting (`lec9.js`) | ✅ Completed |
 | **Day 12** | Arrays in JavaScript (Part 1) | Array creation, indexing, `push`/`pop`/`unshift`/`shift`, `includes`/`indexOf`/`join`, and `slice()` vs. `splice()` mutation behavior (`lec10.js`) | ✅ Completed |
+| **Day 13** | Full Code Revision (`lec1.js` – `lec11.js`) | Revised setup, `let`/`const`/`var`, primitive types, type conversion & coercion, comparisons (`===` vs `==`), Stack/Heap memory, Strings, Numbers & Maths, Date & Time, and Arrays (`lec1.js` – `lec11.js`) | ✅ Completed |
 
